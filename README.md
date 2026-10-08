@@ -40,3 +40,21 @@ Video 20 MB gacha bo'lishi kerak (Telegram bot API chekloviga ko'ra). Ekran yozu
 - To'lov ikki marta tasdiqlanmaydi.
 - Mirror tokenlar bazada ochiq matnda saqlanadi, shuning uchun `data/` ni yopiq saqlang.
 - Tokenlar chatga/gitga tushsa, BotFather'da `/revoke` qiling.
+
+## Macga ko'chirish
+```bash
+git clone https://github.com/cubercaat/promptbot.git   # yoki zip'ni oching
+cd promptbot
+```
+Kodni tahrirlash uchun hozir ham, hostingga yuklashdan oldin ham shu papka yetarli. Mahalliy sinash uchun (ixtiyoriy): `brew install php`, so'ng `php -l webhook.php lib.php cron.php` sintaksisni tekshiradi.
+Hostingga yuklash: papka ichidagi fayllarni (`.git` siz) `public_html`ga ko'chiring va yuqoridagi "O'rnatish" qadamlarini bajaring.
+
+## Fayllar
+| Fayl | Vazifasi |
+|---|---|
+| `config.php` | token, admin ID, domen, boshlang'ich karta/tariflar |
+| `lib.php` | baza, Telegram API, mirror bot almashtirish |
+| `webhook.php` | botning asosiy mantiqi (menyu, to'lov, admin, mirror) |
+| `cron.php` | obuna eslatmalari |
+| `set_webhook.php` | asosiy botni ulash |
+| `data/` | baza, media, cheklar (web'dan yopiq bo'lsin) |
